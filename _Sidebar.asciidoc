@@ -8,7 +8,7 @@
 ### Installation
 
  * [[Installation of Modelio]]
- * [[Deployment of "Attack Tree Designer" module in Modelio]]
+* link:Deployment-of-Attack-Tree-Designer-module-in-Modelio[Deployment of Attack Tree Designer module in Modelio]
 
 ### How to use
 
