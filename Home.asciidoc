@@ -7,7 +7,7 @@
 ![](http://forge.modelio.org/attachments/download/22610/Example.png)
 **Figure 1 : Attack Tree Designer Environment**
 
- * link:Introduction-to-Attack-Trees [Introduction to Attack Trees]
+* link:Introduction-to-Attack-Trees[Introduction to Attack Trees]
  * [[Attack Tree Designer Overview]]
 
 ## Installation
