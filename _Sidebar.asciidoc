@@ -2,7 +2,7 @@
 
 ### Introduction
 
-* link:Introduction-to-Attack-Trees[Introduction to Attack Trees]]
+* link:Introduction-to-Attack-Trees[Introduction to Attack Trees]
  * [[Attack Tree Designer Overview]]
 
 ### Installation
