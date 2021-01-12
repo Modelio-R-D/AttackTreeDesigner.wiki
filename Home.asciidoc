@@ -13,7 +13,7 @@
 ## Installation
 
 * link:Installation-of-Modelio[Installation of Modelio]
-* link:Deployment-of-"Attack-Tree-Designer"-module-in-Modelio[Deployment of "Attack Tree Designer" module in Modelio]
+* link:Deployment-of-Attack-Tree-Designer-module-in-Modelio[Deployment of "Attack Tree Designer" module in Modelio]
 
 ## How to use
 
@@ -21,11 +21,11 @@
 * link:Diagram-Palette-Tools[Diagram Palette Tools]
 * link:Attack-Tree-Commands[Attack Tree Commands]
 * link:Attack-Tree-Property-Page[Attack Tree Property Page]
-* link:Create-an-"Attack-Tree"-Diagram[Create an "Attack Tree" Diagram]
-* link:Create-a-new-"Attack"-element[Create a new "Attack" element]
-* link:Create-"Connections"-between-"Attacks"[Create "Connections" between "Attacks"]
-* link:Create-a-"Counter-Measure"[Create a "Counter Measure"]
-* link:Create-a-"Reference"-to-other-attack-trees[Create a "Reference" to other attack trees]
+* link:Create-an-Attack-Tree-Diagram[Create an "Attack Tree" Diagram]
+* link:Create-a-new-Attack-element[Create a new "Attack" element]
+* link:Create-Connections-between-"Attacks"[Create "Connections" between "Attacks"]
+* link:Create-a-Counter-Measure[Create a "Counter Measure"]
+* link:Create-a-Reference-to-other-attack-trees[Create a "Reference" to other attack trees]
 * link:Auto-Layout-Attack-Tree-Diagram[Auto-Layout Attack Tree Diagram]
 * link:Attack-Tags[Attack Tags]
 * link:Masking-and-Unmasking-sub-trees[Masking and Unmasking sub trees]
