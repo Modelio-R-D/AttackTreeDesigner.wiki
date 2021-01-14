@@ -8,6 +8,7 @@ The Attack Tree Designer User Interface is composed of :
 
 
 image:images//UI.png[]
+
 **Figure 1: Attack Tree User Interface**
 
 image:images//AttackTreeCommand.png[]
