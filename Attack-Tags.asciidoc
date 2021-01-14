@@ -3,7 +3,7 @@ Each attack in an Attack Tree contains a list of <b>Tags</b> (similar to UML tag
 **List of Attack Tags**
 
 
-There are <b>Default Tags</b> that are predefined by <b>Attack Tree Designer</b> and there are <b>Custom Tags</b> that can be added and modified by users (See Figure 1).
+There are **Default Tags** that are predefined by **Attack Tree Designer** and there are **Custom Tags** that can be added and modified by users (See Figure 1).
 Here is the list of tags that can be found in an attack
 
 * **Severity** : it represents how dangerous and how much damage could an attack inflict.
