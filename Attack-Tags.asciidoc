@@ -17,8 +17,7 @@ image:images//attack_tags.png[]
 
 **Figure 1 : Attack Tags** 
 
-Update Attack Tags
----------------
+**Update Attack Tags**
 
 Attacks contain a list of tags that can be updated via the property page (See Figure 2). 
 
@@ -58,8 +57,8 @@ image:images//PropagatingProbabilityRules.png[]
 **Figure 4 : Propagating Probability Tags to parents**
 
 
-Attack Custom Tags
----------------
+**Attack Custom Tags**
+
 
 ### Add a new Custom Tag
 
