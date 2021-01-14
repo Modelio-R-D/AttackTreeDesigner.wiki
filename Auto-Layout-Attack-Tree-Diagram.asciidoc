@@ -8,4 +8,5 @@ image:images//autolayout_command.gif[]
 AutoLayout is helpful with complex trees as it is illustrated by Figure 2. 
 
 image:images//autolayout.png[]
+
 **Example of AutoLayout Command applied on a random tree**
