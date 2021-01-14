@@ -35,9 +35,9 @@ image:images//Example.png[]
 
 ## Examples of attack trees
 
-Examples of attack trees can be found [here](http://forge.modelio.org/projects/attacktree-modelio38/files). These examples have been designed throughout the H2020 research project [CPSwarm](https://www.cpswarm.eu/).
+Examples of attack trees can be found link:http://forge.modelio.org/projects/attacktree-modelio38/files[here]. These examples have been designed throughout the H2020 research project link:https://www.cpswarm.eu/[CPSwarm].
 
-![](http://forge.modelio.org/attachments/download/22520/Modify-Firmware-Diagram.png)
+image:images//Modify-Firmware-Diagram.png[]
 **Example of an Attack Tree : "Modify-Firmware"**
 
 
