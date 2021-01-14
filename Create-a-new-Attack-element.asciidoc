@@ -1,4 +1,5 @@
 To add a new attack in the diagram, simply click the "create attack" tool and place the new attack in the diagram.
 
 image:images//create_attack.gif[]
+
 **Create a new attack element**
