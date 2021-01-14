@@ -7,7 +7,9 @@ The Attack Tree Designer User Interface is composed of :
  * <b>Property Page : </b> displays the properties of the selected element such as tags, counter-measures, etc
 
 image:images//UI.png[]
+
 <b>Figure 1: Attack Tree User Interface<b> 
 
 image:images//AttackTreeCommand.png[]
+
 <b>Figure 2: Attack Tree Commands<b> 
