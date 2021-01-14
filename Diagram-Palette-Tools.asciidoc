@@ -13,5 +13,7 @@ There are four available sets of tools used by Attack tree diagrams:
  3. Notes and Constraints for adding comments or UML constraints
 
  4. Free Drawing for drawing shapes
+
        image:images//tools.png[]
+
     **Attack Tree Palette Tools**
