@@ -19,8 +19,8 @@ The created counter-measure are visible in the property page of the attack tree 
 image:images//counter-measure-property.png[]
 **Figure 3 : Property Page of an attack with a counter-measure**
 
-Delete a Counter Measure
----------------
+**Delete a Counter Measure**
+
 As it is the case to almost all Model Elements, you can delete a <b>Counter Measure</b> by selecting the Counter Measure note and pressing the "Delete" button or by right-clicking the element and selecting the Delete Command.
 
 Propagating **Counter Measures** to the parents
